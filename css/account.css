@@ -249,6 +249,18 @@
 .lamp-rope.is-pulling {
   cursor: grabbing;
 }
+.lamp-rope,
+.lamp-rope:hover,
+.lamp-rope:focus-visible,
+.lamp-rope:active,
+.lamp-rope.is-pulling {
+  background: transparent;
+  background-image: none;
+  border: 0;
+  box-shadow: none;
+  animation: none;
+  transform: none;
+}
 .lamp-rope:focus-visible {
   outline: 2px solid var(--lime);
   outline-offset: 3px;
